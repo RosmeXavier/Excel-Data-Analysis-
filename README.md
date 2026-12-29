@@ -4,6 +4,6 @@
 - Used Excel Functions
 
 
-## Assignment 2: Excel Analysis
-- Sorting and Cleaning  of Data
-![Image](Images/sssc.jpg)
+## Assignment 2: Data Cleaning and Data Transformation
+- Handling Missing Values :
+  Using the Find and Replace function, discovered missing values in 'Price' and replaced them with the average value of the price column.
